@@ -1,0 +1,3000 @@
+[
+  {
+    "domains": [],
+    "selector": "#adblock_screen",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock_message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblockInfo",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock_floating_message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock_msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ads-block-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".deadblocker-header-bar",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".detected-block-modal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".no-ad-reminder",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kimo.ma"
+    ],
+    "selector": ".adb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "azrotv.com"
+    ],
+    "selector": ".adbn-wrap",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "freestore.app"
+    ],
+    "selector": ".adbn2-wrap2",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "4algeria.com"
+    ],
+    "selector": "#exposeMask",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ak.sv"
+    ],
+    "selector": "#ignielAdBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "chahid4u.tk"
+    ],
+    "selector": "#unblocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "okanime.tv"
+    ],
+    "selector": ".jconfirm",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fctvhd.com"
+    ],
+    "selector": ".mw-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "4algeria.com"
+    ],
+    "selector": ".xenOverlay",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "azrotv.com"
+    ],
+    "selector": "div[id^=\"laoad_Adb\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "shahid4u.club"
+    ],
+    "selector": ".adsBox",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "bouweenpc.nl"
+    ],
+    "selector": "#header-banner",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "rtlxl.nl"
+    ],
+    "selector": ".adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "spele.nl"
+    ],
+    "selector": ".adblocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "koolhydraatarmerecepten.info"
+    ],
+    "selector": "body > [style^=\"z-index: 1000000; \"]",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocker-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".main_adbalert",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".pane-emediate",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mediafire.com"
+    ],
+    "selector": "#abnotify",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "codebeautify.org"
+    ],
+    "selector": "#adBlockerShare",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "llifle.com"
+    ],
+    "selector": "#ad_blocker_found",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "flightradar24.com"
+    ],
+    "selector": "#bottomRightPanel",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "audiotag.info"
+    ],
+    "selector": "#dclaim",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "videofun.me"
+    ],
+    "selector": "#flowplayer > div[class][style]:first-child",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "abc-fonts.me"
+    ],
+    "selector": "#galepro-core-adb-enabled",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "yocast.tv"
+    ],
+    "selector": "#ra9e",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "flightradar24.com"
+    ],
+    "selector": "#responsiveBottomPanel",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "techonthenet.com"
+    ],
+    "selector": "#sabl",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "outlook.live.com"
+    ],
+    "selector": ".N3k7EN5vRGTrONWBPg250",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "myanimelist.net"
+    ],
+    "selector": "._unit",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocker-warning",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "photofilters.com"
+    ],
+    "selector": ".adBlocked",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "biggestplayer.me"
+    ],
+    "selector": ".adblock + *",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nexusmods.com"
+    ],
+    "selector": ".areplacer",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "hearthhead.com",
+      "wowhead.com"
+    ],
+    "selector": ".block-bg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "wowhead.com"
+    ],
+    "selector": ".block-bgimg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "audiotag.info"
+    ],
+    "selector": ".dialog-fog",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "euroiphone.eu"
+    ],
+    "selector": ".div-download-h",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "euroiphone.eu"
+    ],
+    "selector": ".div-download-v",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "findretros.com"
+    ],
+    "selector": ".fuck-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "technologypep.com"
+    ],
+    "selector": ".main-container-wrap > div[class$=\"-bg\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "technologypep.com"
+    ],
+    "selector": ".main-container-wrap > div[id][class][style*=\"opacity\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "biggestplayer.me"
+    ],
+    "selector": ".masr",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "rediafile.com"
+    ],
+    "selector": ".protection:not(body)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "videobug.net",
+      "videofun.me",
+      "vidzur.com"
+    ],
+    "selector": ".randid",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "toolslib.net"
+    ],
+    "selector": ".row > .col-md-7 > .panel-default",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "codeshare.io"
+    ],
+    "selector": ".sad-face",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "hearthhead.com",
+      "thottbot.com",
+      "wowhead.com"
+    ],
+    "selector": ".sidebar-bg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "biggestplayer.me"
+    ],
+    "selector": ".soret",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "spanishdict.com"
+    ],
+    "selector": ".whitelist",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ftuapps.dev"
+    ],
+    "selector": "[style*=\"cursor: no-drop;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "play44.net",
+      "videobug.net",
+      "videofun.me",
+      "vidzur.com",
+      "yucache.net"
+    ],
+    "selector": "[style^=\"position: absolute; width: 100%;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pkmods.com"
+    ],
+    "selector": "body > div[style*=\"z-index\"][style*=\"background\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "leechyscripts.com"
+    ],
+    "selector": "div[class^=\"chp_ads_block_modal\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "freelogovectors.net"
+    ],
+    "selector": "div[class^=\"popup\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nslookup.io"
+    ],
+    "selector": "div[id$=\"-fallback\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "financerites.com"
+    ],
+    "selector": "div[id^=\"__vliadb\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "strikeout.co",
+      "vipbox.sx",
+      "vipleague.co",
+      "vipleague.is"
+    ],
+    "selector": "div[style=\"display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nexusmods.com"
+    ],
+    "selector": "div[style=\"float: left; width: 728px; height: 90px; background: #313131;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "efootballdb.com"
+    ],
+    "selector": "div[style=\"position: fixed; top: 0px; left: 0px; background-color: rgba(0, 0, 0, 0.8); width: 100vw; height: 100vh; z-index: 9999999;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "playonlinux.com"
+    ],
+    "selector": "div[style=\"text-align:center;  border-radius:7px; width:160px;  border:1px solid #666666;  margin-left:5px;padding-right:5px;color:#FFF;  background-color:#666;font-family:Maven Pro,century gothic, arial, helvetica, sans serif;padding-top:94px;  height:600px;  padding-left:5px; font-size:18px; \"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "byzoo.org",
+      "videobug.net"
+    ],
+    "selector": "div[style^=\"position: absolute; width: 300px;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "homerun.re",
+      "strikeout.co",
+      "vipbox.sx",
+      "vipleague.ch",
+      "vipleague.co",
+      "vipleague.is",
+      "vipleague.me"
+    ],
+    "selector": "span[id][style] > div[id]:first-child:last-child",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "redtube.com"
+    ],
+    "selector": "#as_131",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "redtube.com"
+    ],
+    "selector": "#slidePanelContainerAB",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "redtube.com"
+    ],
+    "selector": ".qb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "shadbase.com"
+    ],
+    "selector": "img[alt=\"adblock\"]",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#AdBlockDialog",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#aabl-container",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#abp-killer",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adBlockAlert",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adBlockAlertWrap",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adBlockDetect",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adBlockerModal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#ad_blocker",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adb-actived",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adb-enabled",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adb-enabled3",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adb-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adbWarnContainer",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adbcontainer-popup",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-alert",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-box",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-honeypot",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-modal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-notice",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblockDetect",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblockWrap",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock_detected",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock_msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblock_tooltip",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblockerModal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblocker_announce",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblocker_message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblocker_modal_overlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblockinfo",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblockpopup",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adbpopup",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#ads-blocked",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adsblocker_detected",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#advertisementjsalert",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#anti_adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#box-adblocker-wrap",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#checkadblockernow",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#content_adblock_message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#detection-block",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#detection-block-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#detectAdblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#detectadblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#fnAdblockingOverlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#fondAdblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#gothamadblock_msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#gothamadblock_overlayh_n",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#js-popup-blocker",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#mdp-deblocker-ads",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#mdp-deblocker-js-disabled",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#message_adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#modal-adblocker",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#notify-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#tie-popup-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#wrapperBlocker",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".AdblockBanner",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".AdblockMessage",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".AdblockMessage_msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".BrokenAd",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ab-detected",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ab-detector-wrap",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-alert-message-text",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-alert-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-block-detected",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-block-enabled",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-block-message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-block__overlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocked",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocked-container",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocked-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocker-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad-blocking-advisor-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad_block_detected",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad_block_off",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ad_blocker",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlock-banner",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlockDetectModal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlockDetectedSign",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlockNotification",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlockNotificationOverlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adBlockWarning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adace-popup-detector",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adb-detect.simple-alert-boxes",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adb-enabled",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adbd-background",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adbd-message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adbd-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-modal",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-modal-content",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-notification-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-player",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-stop",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-warning-partial-component",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-warning-teaser",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblockOverlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock_detector",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock_enabled",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock_floating_message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblockalert",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblocker-message",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblocker-root",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblocker-wrap",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".ads-block-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adsblocked",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".blockingAd",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".counterAdblocks",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".deadblocker-header-bar",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".deadblocker-header-bar-inner",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".detectBlockBox",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".dispositifAdblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".dispositifAdblockContent",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".dispositifAdblockMessageBox",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".fuckYouAdBlock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".fuckYouAdBlock2",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".header-blocked-ad",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".js-ad-whitelist-notice",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".js-checkad-warning",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".kill-adblock-container",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".modal__body-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".msg-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".noadblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".remove-adblock-msg",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".svg-adblock-full",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".svg-adblock-full--box",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".test-adblock-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".top-bar-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".wp_adblock_detect",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "[class][data-sitename][data-header-version] > div[id^=\"detection-block\"]",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "adblock-detect",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "adblock-modal-component",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "adblocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "cowcotland.com",
+      "wamiz.com"
+    ],
+    "selector": "#adblocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "jaitoutcompris.com"
+    ],
+    "selector": "#antiBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nautiljon.com"
+    ],
+    "selector": "#cmsg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "wikihow.com"
+    ],
+    "selector": "#contribute_footer",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "iphonesoft.fr",
+      "iphonetweak.fr"
+    ],
+    "selector": "#msgUser",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "retinaboys.com"
+    ],
+    "selector": "#screen_block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "lagrosseradio.com"
+    ],
+    "selector": "#warn",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "monacomatin.mc",
+      "nicematin.com",
+      "varmatin.com"
+    ],
+    "selector": ".RhooBg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "scantrad.net"
+    ],
+    "selector": ".adbon",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "trackr.fr"
+    ],
+    "selector": ".alert-dashed",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "journaldugeek.com"
+    ],
+    "selector": ".banner__content",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "closermag.fr",
+      "grazia.fr",
+      "topsante.com"
+    ],
+    "selector": ".dfp-slot",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "soonnight.com"
+    ],
+    "selector": ".display_natural",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ceesty.com",
+      "clkme.me",
+      "clkmein.com",
+      "cllkme.com",
+      "corneey.com",
+      "destyy.com",
+      "festyy.com",
+      "gestyy.com",
+      "jigbig.tk",
+      "newsfortrump.ga",
+      "sh.st",
+      "shorte.st",
+      "skiip.me",
+      "skipp.io",
+      "viid.me",
+      "wiid.me"
+    ],
+    "selector": ".information-container",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "dzfoot.com"
+    ],
+    "selector": ".messageB",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "monacomatin.mc",
+      "nicematin.com",
+      "varmatin.com"
+    ],
+    "selector": ".modalRhoo",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "multiup.io"
+    ],
+    "selector": ".mfp-bg, .mfp-wrap",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "etr.fr"
+    ],
+    "selector": ".no_block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "radiox.com"
+    ],
+    "selector": ".notifyjs-corner",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "malekal.com"
+    ],
+    "selector": ".topad",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "malekal.com"
+    ],
+    "selector": ".Here",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "papergeek.fr"
+    ],
+    "selector": "[id^=\"padb_widget_\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forumdz.com"
+    ],
+    "selector": "body .breadcrumb + center > [color=\"red\"] > b",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.pcastuces.com"
+    ],
+    "selector": "div > [src] + [id] + [class][style^=\"display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "closermag.fr"
+    ],
+    "selector": "div[id^=\"detection-block\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum-xiaomi.com"
+    ],
+    "selector": "div[style=\"background: rgba(0, 0, 0, 0.9); display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bd-sanctuary.com",
+      "cine-sanctuary.com",
+      "comics-sanctuary.com",
+      "manga-sanctuary.com"
+    ],
+    "selector": "div[style^=\"background:#444;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pausecafein.fr"
+    ],
+    "selector": "#adb-pop",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "#adblocktest",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "dbz-fantasy.com"
+    ],
+    "selector": "#adTeaser",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "fstore.biz"
+    ],
+    "selector": "#adblockinfo",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "dz-android.com",
+      "freeiphone.fr",
+      "hommedumatch.fr",
+      "jetetroll.com",
+      "testious.com"
+    ],
+    "selector": "#adsense",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "debrideurstream.fr"
+    ],
+    "selector": "#pubdirecte",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "ot-boutique.fr"
+    ],
+    "selector": "#publicite",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "iwin.com"
+    ],
+    "selector": "#sponsorText",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "fairytailmx.com"
+    ],
+    "selector": "#sponsored-ad",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "hypebeast.com",
+      "hypebeast.kr"
+    ],
+    "selector": ".ad-blocked",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "forum.virtualdjing.com"
+    ],
+    "selector": ".adFrame",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "japscan.lol"
+    ],
+    "selector": ".ad_slot",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "gamaniak.com"
+    ],
+    "selector": ".adsbygoogle",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "dealerdunet.fr"
+    ],
+    "selector": ".text_ads",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "comptoir-info.com"
+    ],
+    "selector": ".textad",
+    "type": "exception"
+  },
+  {
+    "domains": [],
+    "selector": ".diysdk_webServices_banners1und1MainContent",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "usgang.ch"
+    ],
+    "selector": "#rectangle-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "minimultik.ru"
+    ],
+    "selector": "#abDetected",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "patrioty.org.ua"
+    ],
+    "selector": "#ad_pu_modal",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "i.factor.ua"
+    ],
+    "selector": "#adb-info",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sanstv.ru"
+    ],
+    "selector": "#adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "dressupmix.ru",
+      "teensgames.ru"
+    ],
+    "selector": "#adblock_popup",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "vesti-ukr.com"
+    ],
+    "selector": "#adblockpopup",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "wotactions.com"
+    ],
+    "selector": "#ads_warning",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "polska-ie.com"
+    ],
+    "selector": "#adsense",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "novostroy-m.ru"
+    ],
+    "selector": "#advert_result",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "cxem.net"
+    ],
+    "selector": "#antiAdBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "e.mail.ru",
+      "octavius.mail.ru"
+    ],
+    "selector": "#app-canvas .layout__overflow-container > .advert-column",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "e.mail.ru",
+      "octavius.mail.ru"
+    ],
+    "selector": "#app-canvas .layout__overflow-container > .slot",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "elhow.ru"
+    ],
+    "selector": "#b-info-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "piratia.su"
+    ],
+    "selector": "#block-warning",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ma.by"
+    ],
+    "selector": "#bodysubcont > div[style^=\"padding\"]:not([id]):not([class])",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ucoin.net"
+    ],
+    "selector": "#bottom-notice",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pln-pskov.ru"
+    ],
+    "selector": "#check_ad_block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "chipinfo.pro"
+    ],
+    "selector": "#content-container > div[style^=\"position: fixed;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "rusnext.ru"
+    ],
+    "selector": "#detectAdblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sd-company.su"
+    ],
+    "selector": "#dom_adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "myshared.ru"
+    ],
+    "selector": "#download_form > .uk-margin-top[style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.bestflowers.ru"
+    ],
+    "selector": "#exposeMask",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "internet-law.ru"
+    ],
+    "selector": "#fab-enabled",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "frkp.lol"
+    ],
+    "selector": "#film > #content > span[style=\"color:#ff6a00;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gk-stalker.xyz"
+    ],
+    "selector": "#gkadblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pastenow.ru"
+    ],
+    "selector": "#google-block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gamesubject.com"
+    ],
+    "selector": "#headb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "provinceinfo.ru"
+    ],
+    "selector": "#header > .container > a[href=\"/menu\"] ~ h2",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "info-mage.ru"
+    ],
+    "selector": "#helpme[style=\"display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "poncy.ru"
+    ],
+    "selector": "#hide-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "artfile.me"
+    ],
+    "selector": "#jadb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kissvk.com"
+    ],
+    "selector": "#madBlockModal,.modal-backdrop",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "aratta-ukraine.com",
+      "drawnstories.ru",
+      "gisclub.tv",
+      "kinda.media",
+      "teremok.org.ua",
+      "webos-forums.ru"
+    ],
+    "selector": "#mdl_adb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "asn.in.ua",
+      "beadeath.dclans.ru"
+    ],
+    "selector": "#mdl_ctnr",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "photolessons.org"
+    ],
+    "selector": "#modal-adbmon-div",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ostroh.info"
+    ],
+    "selector": "#modal.modal-bg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mover.uz"
+    ],
+    "selector": "#oframeplayer > [class][style^=\"display: block\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "md4u.ru"
+    ],
+    "selector": "#pagecontent > div[style*=\"background-color\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "alensat.org",
+      "forummikrotik.ru"
+    ],
+    "selector": "#phpbb-ads-ab",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.flprog.ru"
+    ],
+    "selector": "#phpbb_announcement",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sostav.ru"
+    ],
+    "selector": "#rek_blocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "math-prosto.ru"
+    ],
+    "selector": "#requestShutOfBlocker",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mnogoto4ka.ru"
+    ],
+    "selector": "#sb-site > div[class][style*=\"z-index\"][style*=\"999999\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "zx-pk.ru"
+    ],
+    "selector": "#stickymsg",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "professorweb.ru"
+    ],
+    "selector": "#submain > div[class^=\"a\"][style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kaermorhen.ru"
+    ],
+    "selector": "#top-line-container",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "numberempire.com"
+    ],
+    "selector": "#toplink > h3[style=\"color: red\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ganoderma-mushrooms.com",
+      "korrektor.name",
+      "varicream.org"
+    ],
+    "selector": "#turn_advert.adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "vsaduidoma.com"
+    ],
+    "selector": ".ABD_display_wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "eurabota.com"
+    ],
+    "selector": ".abtop",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sprashivalka.com"
+    ],
+    "selector": ".ad",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "topcraft.ru"
+    ],
+    "selector": ".ad-info",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bycard.by",
+      "goodfon.ru",
+      "old-games.ru",
+      "satsis.info",
+      "swordmaster.org"
+    ],
+    "selector": ".adb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "vsadu.ru"
+    ],
+    "selector": ".adb-block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "andevice.ru",
+      "dietdo.ru"
+    ],
+    "selector": ".adb-def",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "telesputnik.ru"
+    ],
+    "selector": ".adbPopup",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "tuchkatv.ru"
+    ],
+    "selector": ".adb_m",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "brazzers-hdx.club"
+    ],
+    "selector": ".adblck",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.qrz.ru",
+      "life.ru",
+      "mastergrad.com",
+      "wallpapershome.ru"
+    ],
+    "selector": ".adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nevasport.ru"
+    ],
+    "selector": ".adblock-notify",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "exler.ru"
+    ],
+    "selector": ".adblock-pls",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".adblock-stop",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "zakon.kz"
+    ],
+    "selector": ".adblock_alert",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "tassbiz.ru"
+    ],
+    "selector": ".adblock_notif",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kubik3.ru"
+    ],
+    "selector": ".adbs",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ideya-biznesa.ru"
+    ],
+    "selector": ".admania_adblock_detector",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "cofp.ru"
+    ],
+    "selector": ".admitad-checker-popup",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "24video.xxx"
+    ],
+    "selector": ".adt",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nonameno.com",
+      "rusrek.com"
+    ],
+    "selector": ".alert",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "vk.barkov.net"
+    ],
+    "selector": ".alert-danger",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "2ip.me",
+      "2ip.ua"
+    ],
+    "selector": ".alert-mess > .row",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ria.ru"
+    ],
+    "selector": ".antiblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fotoshop-online.org"
+    ],
+    "selector": ".aslot",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mel.fm"
+    ],
+    "selector": ".b-ad-space__placeholder",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "irk.ru"
+    ],
+    "selector": ".b-adblock-message",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "cs-amba.ru"
+    ],
+    "selector": ".banka",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "medical-club.net"
+    ],
+    "selector": ".blocker-notice,.blocker-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "electric-house.ru"
+    ],
+    "selector": ".blok_forum > div[style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "audio-hi-fi.ru",
+      "electro-sila.ru"
+    ],
+    "selector": ".blok_new > div[style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "015.by",
+      "0312.ua",
+      "032.ua",
+      "0332.ua",
+      "0342.ua",
+      "0352.ua",
+      "0362.ua",
+      "0372.ua",
+      "0382.ua",
+      "0412.ua",
+      "04141.com.ua",
+      "0432.ua",
+      "04563.com.ua",
+      "04596.com.ua",
+      "04597.com.ua",
+      "04598.com.ua",
+      "0462.ua",
+      "0472.ua",
+      "048.ua",
+      "04868.com.ua",
+      "0512.com.ua",
+      "05136.com.ua",
+      "05161.com.ua",
+      "0522.ua",
+      "0532.ua",
+      "05366.com.ua",
+      "0542.ua",
+      "05447.com.ua",
+      "0552.ua",
+      "056.ua",
+      "0564.ua",
+      "0566.com.ua",
+      "0569.com.ua",
+      "057.ua",
+      "061.ua",
+      "06153.com.ua",
+      "0619.com.ua",
+      "0623.com.ua",
+      "06236.com.ua",
+      "06237.com.ua",
+      "06239.com.ua",
+      "06242.ua",
+      "06252.com.ua",
+      "06267.com.ua",
+      "06272.com.ua",
+      "06274.com.ua",
+      "06277.com.ua",
+      "0629.com.ua",
+      "0642.ua",
+      "06452.com.ua",
+      "0652.ua",
+      "0692.ua",
+      "1rnd.ru",
+      "3652.ru",
+      "3654.ru",
+      "3849.com.ua",
+      "44.ua",
+      "4594.com.ua",
+      "5692.com.ua",
+      "62.ua",
+      "6262.com.ua",
+      "6264.com.ua",
+      "65.media",
+      "7232.kz",
+      "8422city.ru",
+      "anapa.life",
+      "angarsk38.ru",
+      "bazhopol.ru",
+      "city01.am",
+      "city41.ru",
+      "comores24.com",
+      "go01.ru",
+      "go11.kz",
+      "go212.by",
+      "go216.by",
+      "go26.ru",
+      "go31.ru",
+      "go61.ru",
+      "go7812.ru",
+      "godublin.info",
+      "golondon.info",
+      "goriga.info",
+      "gorod3466.ru",
+      "gorodarmavir.ru",
+      "goroddomodedovo.ru",
+      "goshymkent.kz",
+      "inaktau.kz",
+      "inalmaty.kz",
+      "inastana.kz",
+      "inatyrau.kz",
+      "infolyubertsy.ru",
+      "inform69.ru",
+      "vilniuje.info",
+      "yocity12.ru"
+    ],
+    "selector": ".bung-container",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kanobu.ru"
+    ],
+    "selector": ".c-moneyPlace_empty",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "tvcook.ru"
+    ],
+    "selector": ".cat",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "rusopen.com"
+    ],
+    "selector": ".classblsi.addshr",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ppc.world"
+    ],
+    "selector": ".detected-block-modal",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "smotrisport.tv"
+    ],
+    "selector": ".dont-add-our-site-pls",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ixbt.com"
+    ],
+    "selector": ".fc-ab-root",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "goha.ru"
+    ],
+    "selector": ".goha_ads",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "goha.ru"
+    ],
+    "selector": ".goha_ads_acceptable",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "reshu.by",
+      "reshuent.kz",
+      "sdamgia.ru"
+    ],
+    "selector": ".googlead",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "the-village.com.ua"
+    ],
+    "selector": ".infoA",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "dropmefiles.com.ua",
+      "dropmefiles.net"
+    ],
+    "selector": ".intro",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "winzoro.net"
+    ],
+    "selector": ".isadNotif",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ivi.ru"
+    ],
+    "selector": ".ivi-footer ~ div[class] > style + div[class]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "doctorrouter.ru"
+    ],
+    "selector": ".jgcabd-container",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ppc.world"
+    ],
+    "selector": ".js-detected-block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "dtf.ru",
+      "vc.ru"
+    ],
+    "selector": ".layout__right-column > div[class*=\" \"][style] > div[class*=\" \"] > div:only-child",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "e.mail.ru",
+      "octavius.mail.ru"
+    ],
+    "selector": ".letter-list-item-adv",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "space.utema.ru"
+    ],
+    "selector": ".main-content-padding > div[class]:not([itemprop])",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "shuba.life"
+    ],
+    "selector": ".md\\:u-block",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "peers.tv"
+    ],
+    "selector": ".moanerwrap",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "megatest.online"
+    ],
+    "selector": ".msg-AdBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ykt.ru"
+    ],
+    "selector": ".n-banner--adblocked",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "animeland.su",
+      "itcats.ru",
+      "nekto.me",
+      "noadsradio.ru",
+      "sharkgame.ru",
+      "studies.in.ua",
+      "w10.jeanzzz.ru"
+    ],
+    "selector": ".no-adb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "yarik-sat.com"
+    ],
+    "selector": ".noadb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mail.rambler.ru"
+    ],
+    "selector": ".notification-warning",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "delfi.lv"
+    ],
+    "selector": ".notification-widget",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "radio.yandex.by",
+      "radio.yandex.kz",
+      "radio.yandex.ru"
+    ],
+    "selector": ".notify",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "alexfilm.cc"
+    ],
+    "selector": ".panel-primary",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "izmailov.tv"
+    ],
+    "selector": ".popupBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "newnavitel.blogspot.com"
+    ],
+    "selector": ".post-body > div[dir] > div[dir] > h1#result",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "animedub.ru"
+    ],
+    "selector": ".poverh",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pythonworld.ru"
+    ],
+    "selector": ".pythonworld-contributor",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "veseloeradio.ru"
+    ],
+    "selector": ".racy_sidebar",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fanfics.me"
+    ],
+    "selector": ".red.nodata",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "webofcomics.ru"
+    ],
+    "selector": ".reklandvipinfo",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sdamgia.ru"
+    ],
+    "selector": ".S29e4f5cdae",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "101.ru"
+    ],
+    "selector": ".showMessageAdBlock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "playunturned.ru"
+    ],
+    "selector": ".side_left > center",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "playunturned.ru"
+    ],
+    "selector": ".side_right > center",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "qaru.site"
+    ],
+    "selector": ".similar.a[style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "slivap.ru"
+    ],
+    "selector": ".svg-adblock",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "l-a-w.ru",
+      "mhelp.kz"
+    ],
+    "selector": ".swal2-container",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "objavlenija.respublika.cz"
+    ],
+    "selector": ".sweet-alert,.sweet-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "kinoafisha.ua"
+    ],
+    "selector": ".turn-off-add-block-text",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "stalkerportaal.ru"
+    ],
+    "selector": ".video_adsense",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bookskeeper.ru",
+      "e-xecutive.ru"
+    ],
+    "selector": ".warning",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "cyberscore.live"
+    ],
+    "selector": ".wrapper-partner-rb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.bestflowers.ru"
+    ],
+    "selector": ".xenOverlay",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "i.factor.ua"
+    ],
+    "selector": "[data-place-block]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "auto62rus.ru",
+      "eset-key.ru",
+      "mycrib.ru",
+      "piggy-bank.online",
+      "politonline.ru",
+      "showmehow.ru"
+    ],
+    "selector": "[data-type=\"anti-abp\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "megogo.net"
+    ],
+    "selector": "[data-widget*=\"adblockOverlayEnabled\"] .notifications",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "lr-club.com"
+    ],
+    "selector": "a[href=\"https://adblockplus.org/ru/faq_basics#disable\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "drive2.ru"
+    ],
+    "selector": "a[href][target=\"_blank\"] > img[src][style^=\"width: 100%; height: auto;\"][style*=\"vertical-align: middle; max-width: 240px;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pic4you.ru",
+      "pic5you.ru"
+    ],
+    "selector": "body > #bb",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "forum.vip-cxema.org"
+    ],
+    "selector": "body > #document_modal.modal,#some_ad_block_key_popup",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "it-enginer.ru"
+    ],
+    "selector": "body > #modal[style*=\"blur\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "dominus.kiev.ua"
+    ],
+    "selector": "body > #myModal",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "newkaliningrad.ru"
+    ],
+    "selector": "body > .soclinks + script + div[class]:not([id])",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "swaego.ru"
+    ],
+    "selector": "body > .special-message-wrapper",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ukr.net"
+    ],
+    "selector": "body > .yellow-die",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "poznamka.ru"
+    ],
+    "selector": "body > [id]:not([class])[style^=\"z-index\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "in-trend.biz"
+    ],
+    "selector": "body > [id][style^=\"z-index\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fightnews.info"
+    ],
+    "selector": "body > blockquote",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "torrnado.win"
+    ],
+    "selector": "body > div > .a-overlay",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "finget.ru",
+      "katalog-aktsii.ru",
+      "rp5.by",
+      "rp5.kz",
+      "rp5.ru",
+      "sms24.info",
+      "sms24.me",
+      "vikings-warofclans.ru"
+    ],
+    "selector": "body > div:not([id]):not([class])[style^=\"position\"][style*=\"background\"][style*=\"z-index\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "just-for-fun.ru"
+    ],
+    "selector": "body > div[class*=\"-container\"][class*=\"-hide\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "anticollector.biz.ua",
+      "cnc3018.ru",
+      "factorio.su"
+    ],
+    "selector": "body > div[class][style*=\"background\"][style*=\"display: block\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gdekluet.ru"
+    ],
+    "selector": "body > div[class^=\"stop-block\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "admin.rainbow-online.ru",
+      "gitjournal.tech",
+      "logist.uxxo.ru",
+      "meteoservice.ru",
+      "pawno-info.ru"
+    ],
+    "selector": "body > div[id]:not([class])[style=\"display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "factorio.su"
+    ],
+    "selector": "body > div[id][class][style*=\"background\"][style*=\"visible\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gta.com.ua"
+    ],
+    "selector": "body > div[id][style*=\"background\"][style*=\"visible\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "daz3d.ru",
+      "portfel.info"
+    ],
+    "selector": "body > div[id][style=\"display: block;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "painart.ru"
+    ],
+    "selector": "body > div[id][style^=\"display: block\"][style*=\"background: red\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "igorchernomoretz.com"
+    ],
+    "selector": "body > div[id^=\"ab\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "igorchernomoretz.com"
+    ],
+    "selector": "body > div[id^=\"ab\"] + div[style*=\"cursor\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gisher.org"
+    ],
+    "selector": "body > div[id^=\"ban\"][style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "natural-cosmetology.ru"
+    ],
+    "selector": "body > div[style*=\"background-color:#ff0000;color:#ffffff;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "tut.by"
+    ],
+    "selector": "body > div[style*=\"position: fixed;\"][style*=\"right: 0;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "1snau.ru",
+      "bychico.net",
+      "dyrik.ru",
+      "ecosounds.net",
+      "in-drive.ru",
+      "inforpost.com",
+      "musecube.org",
+      "obozrevatel.com",
+      "oknotivi.ru",
+      "pogodnik.com",
+      "sandero.ru",
+      "turbominer.ru"
+    ],
+    "selector": "body > div[style*=\"z-index\"][style*=\"9999\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "budport.com.ua"
+    ],
+    "selector": "body > div[style^=\"position:fixed;\"][style*=\"z-index\"][style*=\"background\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "blackdesert-info.ru"
+    ],
+    "selector": "div[class][style*=\"z-index\"][style*=\"999999;\"][style*=\"background\"][style*=\"rgb\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "imgrutor.com"
+    ],
+    "selector": "div[class^=\"adblock-warning\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "game2day.ru"
+    ],
+    "selector": "div[class^=\"adblock_\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "lostfilm.tv"
+    ],
+    "selector": "div[class^=\"alarm\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "rutab.net"
+    ],
+    "selector": "div[class^=\"ggmodale\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gismeteo.by",
+      "gismeteo.ru"
+    ],
+    "selector": "div[class^=\"stopblock\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "finfront.ru"
+    ],
+    "selector": "div[class^=\"swal2\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pr-cy.ru"
+    ],
+    "selector": "div[id^=\"aabb\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "savevideo.me"
+    ],
+    "selector": "div[id^=\"ads_notice_\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "liga.net"
+    ],
+    "selector": "div[id^=\"div-gpt-ad\"]",
+    "type": "exception"
+  },
+  {
+    "domains": [
+      "acomics.ru"
+    ],
+    "selector": "div[style*=\"/design/common/pic/please\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "abc-people.com"
+    ],
+    "selector": "div[style*=\"background-color\"][style*=\"position\"][style*=\"z-index\"]",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": "div[style*=\"box-shadow: rgb(136, 136, 136) 0px 0px 12px; color: \"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "zx-pk.ru"
+    ],
+    "selector": "div[style=\"background-color: yellow; border-width: 2px; border-style: dashed; border-color: red;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "pvcalc.ru"
+    ],
+    "selector": "div[style^=\"position:fixed; top:0px; left:0px; opacity: 0.9;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ph4.ru"
+    ],
+    "selector": "div[style^=\"width: 728px; height: 90px;\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bdmbase.ru"
+    ],
+    "selector": "html > .q1",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "7sim.net"
+    ],
+    "selector": "html > body ~ div",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "shuba.life"
+    ],
+    "selector": "img[height][src^=\"https://shuba.life/static/banners/placeholders/\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nv.ua"
+    ],
+    "selector": "img[src=\"/images/dis_blocker_big.jpg\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "drive2.ru"
+    ],
+    "selector": "img[src^=\"https://avatars.mds.yandex.net/get-adfox-content/\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "sdamgia.ru"
+    ],
+    "selector": "main > div[class*=\" \"]:nth-child(-n+2) > div ~ div",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fotoshop-online.org"
+    ],
+    "selector": "section > .col-full + script + center[class]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ph4.ru"
+    ],
+    "selector": "table[width][height=\"90\"][style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "savevideo.me"
+    ],
+    "selector": "td > div[class]:not([id])[style*=\"important\"]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bigpuzzle.ru"
+    ],
+    "selector": "td[valign=\"top\"][width=\"200px\"][height=\"600\"] > div[style]",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bigpuzzle.ru"
+    ],
+    "selector": "td[valign=\"top\"][width=\"240px\"][height=\"600\"]",
+    "type": "block"
+  }
+]

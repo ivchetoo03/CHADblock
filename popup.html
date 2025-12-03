@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="screen-main" class="screen active">
+        <header>
+            <span class="logo">
+                <img src="icons/logo-icon.png" alt="CHADblock" class="logo-icon">
+                CHADblock
+            </span>
+            <button id="btn-settings" class="icon-btn">
+                <img src="icons/settings-icon.png" alt="Settings" class="settings-icon">
+            </button>
+        </header>
+        <div class="content centered">
+            <h2><span id="block-text">Вимкнено</span></h2>
+            <button id="power-btn" class="power-btn">
+                <img src="icons/power-icon.png" alt="Power" class="power-icon">
+            </button>
+        </div>
+        <label class="cookie-card">
+            <input type="checkbox" id="cookie-check">
+            <div class="cookie-info">
+                <img src="icons/cookies-icon.png" alt="Cookies" class="cookies-icon">
+                <span class="cookie-text">Блок сторонніх Cookies</span>
+            </div>
+            <div class="switch-visual"><span class="slider round"></span></div>
+        </label>
+    </div>
+    <div id="screen-settings" class="screen">
+        <header>
+            <button class="back-btn" data-to="screen-main">⬅</button>
+            <h2>Налаштування</h2>
+        </header>
+        <div class="content">
+            <button class="menu-item" id="btn-go-filters">Фільтри</button>
+            <button class="menu-item" id="btn-go-whitelist">Дозволені сайти</button>
+
+            <div class="mode-section">
+                <h3>Режим блокування</h3>
+                <div class="smileys-container">
+
+                    <div class="smiley-btn" id="mode-standard" data-value="standard">
+                        <div class="emoji-circle">
+                            <img src="icons/smile-standart.png" class="smile-icon">
+                        </div>
+                        <span class="mode-label">Базовий</span>
+                    </div>
+
+                    <div class="smiley-btn" id="mode-aggressive" data-value="aggressive">
+                        <div class="emoji-circle">
+                            <img src="icons/goku-aggressive.jpg" class="smile-icon">
+                        </div>
+                        <span class="mode-label">Агресивний</span>
+                    </div>
+
+                </div>
+                <p id="mode-description" class="hint">Опис режиму...</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="screen-filters" class="screen">
+        <header>
+            <button class="back-btn" data-to="screen-settings">⬅</button>
+            <h2>Фільтри</h2>
+        </header>
+        <div class="content">
+            <div id="filters-container" class="list-container"></div>
+
+            <button class="action-btn" id="btn-add-filter">Додати фільтр</button>
+            <button class="action-btn" id="btn-import" style="margin-top: 10px;">Імпортувати з файлу</button>
+        </div>
+    </div>
+
+    <div id="screen-filter-editor" class="screen">
+        <header>
+            <button class="back-btn" data-to="screen-filters">⬅</button>
+            <h2 id="editor-title">Додати фільтр</h2>
+        </header>
+        <div class="content">
+            <div class="input-group" style="flex-direction: column; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px; font-size: 13px; color: #aaa;">Назва
+                        фільтра</label>
+                    <input type="text" id="filter-name-input" class="text-input" placeholder="Мій фільтр"
+                        style="width: 100%;">
+                </div>
+
+                <div>
+                    <label style="display: block; margin-bottom: 5px; font-size: 13px; color: #aaa;">Правила
+                        фільтра</label>
+                    <textarea id="filter-rules-input" class="text-area"
+                        placeholder="##.ad&#10;||example.com^&#10;example.com##.banner" rows="10"
+                        style="width: 100%;"></textarea>
+                </div>
+
+                <button class="add-btn" id="btn-save-filter">Зберегти фільтр</button>
+            </div>
+
+            <div class="hint">
+                Формат правил:<br>
+                <code>##.selector</code> - косметичне правило<br>
+                <code>||domain.com^</code> - мережеве правило
+            </div>
+        </div>
+    </div>
+
+
+    <div id="screen-whitelist" class="screen">
+        <header>
+            <button class="back-btn" data-to="screen-settings">⬅</button>
+            <h2>Дозволені сайти</h2>
+        </header>
+        <div class="content">
+            <div class="input-group">
+                <input type="text" id="whitelist-input" placeholder="example.com" class="text-input">
+                <button id="btn-add-whitelist" class="add-btn">OK</button>
+            </div>
+            <div id="whitelist-container" class="list-container"></div>
+        </div>
+    </div>
+
+    <div id="confirm-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-box">
+            <h3 id="confirm-title">?</h3>
+            <p id="confirm-text">?</p>
+            <div class="modal-buttons">
+                <button id="modal-btn-cancel" class="modal-btn">Ні</button>
+                <button id="modal-btn-ok" class="modal-btn" style="background:#ff4444; color:white">Так</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-import" class="screen">
+        <header>
+            <button class="back-btn" data-to="screen-filters">⬅</button>
+            <h2>Імпорт</h2>
+        </header>
+        <div class="content centered">
+            <div class="drop-zone" id="drop-zone">
+                <p>Перетягніть файл .txt сюди</p>
+                <p>або</p>
+                <span class="browse-btn">Оберіть файл</span>
+                <input type="file" id="file-input" accept=".txt" hidden>
+            </div>
+            <p id="import-status" class="hint"></p>
+        </div>
+    </div>
+
+    <script src="parser.js"></script>
+    <script src="popup.js"></script>
+</body>
+
+</html>

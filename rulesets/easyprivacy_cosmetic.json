@@ -1,0 +1,494 @@
+[
+  {
+    "domains": [],
+    "selector": "#cxense-recs-in-article",
+    "type": "block"
+  },
+  {
+    "domains": [],
+    "selector": ".embed-responsive-trendmd",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "delta.com",
+      "geizhals.de",
+      "harborfreight.com",
+      "flyfrontier.com",
+      "acmemarkets.com",
+      "usaa.com",
+      "capezio.com",
+      "twitch.tv",
+      "spotify.com",
+      "tidal.com",
+      "deezer.com",
+      "pandora.com",
+      "qobuz.com",
+      "soundcloud.com",
+      "vimeo.com",
+      "x.com",
+      "twitter.com",
+      "eventbrite.com",
+      "wunderground.com",
+      "accuweather.com",
+      "formula1.com",
+      "lenscrafters.com",
+      "subway.com",
+      "ticketmaster.*",
+      "livewithkellyandmark.com",
+      "visible.com",
+      "porsche.com",
+      "uber.com",
+      "jdsports.com",
+      "engadget.com",
+      "yahoo.com",
+      "techcrunch.com",
+      "rivals.com",
+      "kkrt.com",
+      "crunchyroll.com",
+      "dnb.com",
+      "dnb.co.uk",
+      "weather.com",
+      "ubereats.com"
+    ],
+    "selector": "+js(set, Navigator.prototype.globalPrivacyControl, false)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "delta.com",
+      "geizhals.de",
+      "harborfreight.com",
+      "flyfrontier.com",
+      "acmemarkets.com",
+      "usaa.com",
+      "capezio.com",
+      "twitch.tv",
+      "spotify.com",
+      "tidal.com",
+      "deezer.com",
+      "pandora.com",
+      "qobuz.com",
+      "soundcloud.com",
+      "vimeo.com",
+      "x.com",
+      "twitter.com",
+      "eventbrite.com",
+      "wunderground.com",
+      "accuweather.com",
+      "formula1.com",
+      "lenscrafters.com",
+      "subway.com",
+      "ticketmaster.*",
+      "livewithkellyandmark.com",
+      "visible.com",
+      "porsche.com",
+      "uber.com",
+      "jdsports.com",
+      "engadget.com",
+      "yahoo.com",
+      "techcrunch.com",
+      "rivals.com",
+      "kkrt.com",
+      "crunchyroll.com",
+      "dnb.com",
+      "dnb.co.uk",
+      "weather.com",
+      "ubereats.com"
+    ],
+    "selector": "+js(set, navigator.globalPrivacyControl, false)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "visible.com"
+    ],
+    "selector": "+js(set-local-storage-item, browser-ids, $remove$)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "usaa.com"
+    ],
+    "selector": "+js(set-cookie, GPC, 1, , reload, 1)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bolighub.dk"
+    ],
+    "selector": "+js(acs, document.getElementsByTagName, gtm.js)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "247sports.com",
+      "androidpolice.com",
+      "bringmethenews.com",
+      "mensjournal.com",
+      "arstechnica.com",
+      "audizine.com",
+      "blackenterprise.com",
+      "boston.com",
+      "cattime.com",
+      "cbr.com",
+      "cheatsheet.com",
+      "collider.com",
+      "comingsoon.net",
+      "cwtv.com",
+      "dogtime.com",
+      "esportstales.com",
+      "forums.hfboards.com",
+      "freep.com",
+      "fresnobee.com",
+      "gamerant.com",
+      "gbatemp.net",
+      "golfdigest.com",
+      "grabify.link",
+      "hancinema.net",
+      "hemmings.com",
+      "howtogeek.com",
+      "ijr.com",
+      "informazionefiscale.it",
+      "inquirer.net",
+      "insider-gaming.com",
+      "knowyourmeme.com",
+      "magesypro.pro",
+      "makeuseof.com",
+      "money.it",
+      "motorbiscuit.com",
+      "movieweb.com",
+      "nationalreview.com",
+      "nbcnews.com",
+      "neopets.com",
+      "nofilmschool.com",
+      "nypost.com",
+      "omg.blog",
+      "order-order.com",
+      "playstationlifestyle.net",
+      "pwinsider.com",
+      "savvytime.com",
+      "screenrant.com",
+      "siliconera.com",
+      "simpleflying.com",
+      "sporcle.com",
+      "stealthoptional.com",
+      "techlicious.com",
+      "technicpack.net",
+      "thedraftnetwork.com",
+      "thefashionspot.com",
+      "thegamer.com",
+      "thelayoff.com",
+      "thenerdstash.com",
+      "titantv.com",
+      "topspeed.com",
+      "twinfinite.net",
+      "videogamer.com",
+      "wnd.com",
+      "worldpopulationreview.com",
+      "wral.com",
+      "wrestlezone.com",
+      "wrestlinginc.com",
+      "xda-developers.com"
+    ],
+    "selector": "+js(acs, document.createElement, admiral)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "apnews.com",
+      "sidereel.com"
+    ],
+    "selector": "+js(acs, document.getElementsByTagName, .pubads)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ranker.com"
+    ],
+    "selector": "+js(aost, HTMLElement.prototype.insertBefore, /[A-Z] .+chunks\\/\\d{4}\\./)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "reuters.com"
+    ],
+    "selector": "+js(aost, admiral, .js?)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "gbatemp.net"
+    ],
+    "selector": "+js(set, admiral, noopFunc)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "abc17news.com",
+      "adoredbyalex.com",
+      "agrodigital.com",
+      "al.com",
+      "aliontherunblog.com",
+      "allaboutthetea.com",
+      "allmovie.com",
+      "allmusic.com",
+      "allthingsthrifty.com",
+      "amessagewithabottle.com",
+      "androidpolice.com",
+      "antyradio.pl",
+      "artforum.com",
+      "artnews.com",
+      "awkward.com",
+      "awkwardmom.com",
+      "bailiwickexpress.com",
+      "barnsleychronicle.com",
+      "becomingpeculiar.com",
+      "bethcakes.com",
+      "blogher.com",
+      "bluegraygal.com",
+      "briefeguru.de",
+      "carmagazine.co.uk",
+      "cattime.com",
+      "cbr.com",
+      "chaptercheats.com",
+      "cleveland.com",
+      "collider.com",
+      "comingsoon.net",
+      "commercialobserver.com",
+      "competentedigitale.ro",
+      "crafty.house",
+      "dailyvoice.com",
+      "decider.com",
+      "didyouknowfacts.com",
+      "dogtime.com",
+      "dualshockers.com",
+      "dustyoldthing.com",
+      "faithhub.net",
+      "femestella.com",
+      "footwearnews.com",
+      "freeconvert.com",
+      "frogsandsnailsandpuppydogtail.com",
+      "fsm-media.com",
+      "funtasticlife.com",
+      "fwmadebycarli.com",
+      "gamerant.com",
+      "gfinityesports.com",
+      "givemesport.com",
+      "gulflive.com",
+      "helloflo.com",
+      "homeglowdesign.com",
+      "honeygirlsworld.com",
+      "hotcars.com",
+      "howtogeek.com",
+      "insider-gaming.com",
+      "insurancejournal.com",
+      "jasminemaria.com",
+      "kion546.com",
+      "lehighvalleylive.com",
+      "lettyskitchen.com",
+      "lifeinleggings.com",
+      "liveandletsfly.com",
+      "lizzieinlace.com",
+      "localnews8.com",
+      "lonestarlive.com",
+      "madeeveryday.com",
+      "maidenhead-advertiser.co.uk",
+      "makeuseof.com",
+      "mardomreport.net",
+      "masslive.com",
+      "melangery.com",
+      "milestomemories.com",
+      "mlive.com",
+      "modernmom.com",
+      "momtastic.com",
+      "mostlymorgan.com",
+      "motherwellmag.com",
+      "movieweb.com",
+      "muddybootsanddiamonds.com",
+      "musicfeeds.com.au",
+      "nationalreview.com",
+      "nj.com",
+      "nordot.app",
+      "nothingbutnewcastle.com",
+      "nsjonline.com",
+      "oakvillenews.org",
+      "observer.com",
+      "oregonlive.com",
+      "pagesix.com",
+      "pennlive.com",
+      "pinkonthecheek.com",
+      "predic.ro",
+      "puckermom.com",
+      "qtoptens.com",
+      "realgm.com",
+      "robbreport.com",
+      "royalmailchat.co.uk",
+      "samchui.com",
+      "sandrarose.com",
+      "screenrant.com",
+      "sheknows.com",
+      "sherdog.com",
+      "sidereel.com",
+      "silive.com",
+      "simpleflying.com",
+      "sloughexpress.co.uk",
+      "spacenews.com",
+      "sportsgamblingpodcast.com",
+      "spotofteadesigns.com",
+      "stacysrandomthoughts.com",
+      "ssnewstelegram.com",
+      "superherohype.com",
+      "syracuse.com",
+      "tablelifeblog.com",
+      "thebeautysection.com",
+      "thecelticblog.com",
+      "thecurvyfashionista.com",
+      "thefashionspot.com",
+      "thegamer.com",
+      "thenerdyme.com",
+      "thenonconsumeradvocate.com",
+      "theprudentgarden.com",
+      "thethings.com",
+      "timesnews.net",
+      "topspeed.com",
+      "toyotaklub.org.pl",
+      "travelingformiles.com",
+      "tutsnode.org",
+      "tvline.com"
+    ],
+    "selector": "+js(rmnt, script, '\"v4ac1eiZr0\"')",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "baeldung.com",
+      "cheatsheet.com",
+      "pwinsider.com",
+      "mensjournal.com"
+    ],
+    "selector": "+js(rmnt, script, admiral)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "usatoday.com"
+    ],
+    "selector": "+js(set, gnt.x.adm, '')",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "247sports.com",
+      "cbsnews.com",
+      "cbssports.com",
+      "indiewire.com",
+      "masslive.com",
+      "pennlive.com",
+      "nypost.com",
+      "pagesix.com",
+      "syracuse.com"
+    ],
+    "selector": "+js(rmnt, script, '\"data-adm-url\"')",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "anikore.jp"
+    ],
+    "selector": "html[class^=\"loading\"]:style(visibility: visible !important;)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "fedex.com"
+    ],
+    "selector": "+js(set-local-storage-item, fdx_enable_new_detail_page, true)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mwed.jp"
+    ],
+    "selector": "+js(acs, document.createElement, keen-tracking)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nicovideo.jp"
+    ],
+    "selector": "+js(no-fetch-if, stella)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "nicovideo.jp"
+    ],
+    "selector": "+js(no-xhr-if, stella)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "abema.tv"
+    ],
+    "selector": "^script:has-text(NREUM)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "abema.tv"
+    ],
+    "selector": "+js(rmnt, script, NREUM)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "phileweb.com"
+    ],
+    "selector": "+js(set-attr, span[class] img.lazyload[width], src, [data-src])",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "e-begin.jp"
+    ],
+    "selector": ".inviewSection:not(.is-show):style(transform: translateY(0) !important; opacity: 1 !important;)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "mustar.meitetsu.co.jp"
+    ],
+    "selector": "body[style=\"opacity: 0;\"]:style(opacity: 1 !important;)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "coomer.st",
+      "kemono.cr"
+    ],
+    "selector": "+js(set-local-storage-item, plausible_ignore, true)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ncbi.nlm.nih.gov"
+    ],
+    "selector": "+js(set, ncbi.sg, {})",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "ncbi.nlm.nih.gov"
+    ],
+    "selector": "+js(set, ncbi.sg.ping, noopFunc)",
+    "type": "block"
+  },
+  {
+    "domains": [
+      "bitdefender.com"
+    ],
+    "selector": "body[style=\"opacity: 0;\"]:style(opacity: 1 !important;)",
+    "type": "block"
+  }
+]

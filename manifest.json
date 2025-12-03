@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "CHADblock",
+  "version": "1.0",
+  "description": "Адблок для гігачадов від гігачадов",
+  "icons": {
+    "16": "icons/logo-icon.png",
+    "48": "icons/logo-icon.png",
+    "128": "icons/logo-icon.png"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/logo-icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_easylist",
+        "enabled": true,
+        "path": "rulesets/easylist.json"
+      },
+      {
+        "id": "ruleset_easyprivacy",
+        "enabled": true,
+        "path": "rulesets/easyprivacy.json"
+      },
+      {
+        "id": "ruleset_antiadblock",
+        "enabled": true,
+        "path": "rulesets/antiadblockfilters.json"
+      },
+      {
+        "id": "ruleset_adguard_ua",
+        "enabled": true,
+        "path": "rulesets/AdGuard Ukrainian.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["popup-blocker.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["rulesets/*.json", "parser.js", "uploader.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chadblock@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
